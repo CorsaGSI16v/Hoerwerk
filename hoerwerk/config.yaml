@@ -1,0 +1,30 @@
+name: Hörwerk
+version: "1.0.0"
+slug: hoerwerk
+description: Lokale Spracherkennung (Deutsch/Französisch) mit TinyASR von Telegram
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+discovery:
+  - wyoming
+ports:
+  10300/tcp: null
+watchdog: tcp://[HOST]:[PORT:10300]
+options:
+  sprache: de
+  suchbreite: 4
+  eigene_woerter: []
+  korrekturen: []
+  satzzeichen_entfernen: true
+  texte_protokollieren: true
+schema:
+  sprache: list(de|fr)
+  suchbreite: int(1,16)
+  eigene_woerter:
+    - str
+  korrekturen:
+    - match(^[^=]+=[^=]*$)
+  satzzeichen_entfernen: bool
+  texte_protokollieren: bool

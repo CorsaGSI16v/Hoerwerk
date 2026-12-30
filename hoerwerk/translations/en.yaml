@@ -1,0 +1,21 @@
+configuration:
+  sprache:
+    name: Language
+    description: Used when Home Assistant does not send a supported language.
+  suchbreite:
+    name: Beam size
+    description: Higher is slightly more accurate but slower. 4 is the model's default, 1 is fastest.
+  eigene_woerter:
+    name: Custom words
+    description: Names that are often misheard (devices, rooms, people). At most about 30; only the 32 rarest words are used.
+  korrekturen:
+    name: Corrections
+    description: Fixed whole-word replacements in the result, written as "wrong=right".
+  satzzeichen_entfernen:
+    name: Strip trailing punctuation
+    description: Removes the full stop, question mark or exclamation mark at the end.
+  texte_protokollieren:
+    name: Log recognised text
+    description: Writes every recognised text and its processing time to the app log.
+network:
+  10300/tcp: Wyoming protocol (only needed for access from outside)

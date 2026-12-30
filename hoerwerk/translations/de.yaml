@@ -1,0 +1,21 @@
+configuration:
+  sprache:
+    name: Sprache
+    description: Wird verwendet, wenn Home Assistant keine unterstützte Sprache mitschickt.
+  suchbreite:
+    name: Suchbreite
+    description: Höher ist etwas genauer, aber langsamer. 4 ist der Standard des Modells, 1 am schnellsten.
+  eigene_woerter:
+    name: Eigene Wörter
+    description: Namen, die oft falsch verstanden werden (Geräte, Räume, Personen). Höchstens etwa 30 – es werden nur die seltensten 32 Wörter verwendet.
+  korrekturen:
+    name: Korrekturen
+    description: Feste Ersetzungen ganzer Wörter im Ergebnis, Form „falsch=richtig“, z. B. „Rolladen=Rollladen“.
+  satzzeichen_entfernen:
+    name: Satzzeichen am Ende entfernen
+    description: Entfernt Punkt, Frage- und Ausrufezeichen am Ende des Textes.
+  texte_protokollieren:
+    name: Erkannte Texte protokollieren
+    description: Schreibt jeden erkannten Text mit Rechenzeit ins Protokoll der App.
+network:
+  10300/tcp: Wyoming-Protokoll (nur nötig für Zugriff von außerhalb)
